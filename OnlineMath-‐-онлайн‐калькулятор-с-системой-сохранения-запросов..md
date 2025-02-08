@@ -1,8 +1,9 @@
-[Князева Таисия Игоревна](https://github.com/DailDaul) - Wiki
+[Князева Таисия Игоревна](https://github.com/DailDaul) - Wiki, структура Git, сервер для нескольких клиентов, стратегия тестирования
 
-[Пешкова Ульяна Игоревна](https://github.com/UliPi29) - ???
+[Пешкова Ульяна Игоревна](https://github.com/UliPi29) - Docker, диаграмма классов, UseCase, Doxigen
 
-[Новосёлова Мария Викторовна](https://github.com/Alie-nek) - frontend
+[Новосёлова Мария Викторовна](https://github.com/Alie-nek) - оконный интерфейс, клиентская часть
 
-[Букарева Анна Викторовна](https://github.com/Kyannittee) - база данных
+[Букарева Анна Викторовна](https://github.com/Kyannittee) - серверная часть
+
 будет дополняться
