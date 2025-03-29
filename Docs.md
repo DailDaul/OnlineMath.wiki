@@ -7,5 +7,5 @@
 
 ### Диаграмма классов клиента
 
-### Диаграмма прецендентов использования
+### [Стратегия тестирования + UseCase](https://onedrive.live.com/personal/a40682d4f51d60a6/_layouts/15/doc2.aspx?resid=cc155364-8dc0-4793-963b-d16ae56052e0&cid=a40682d4f51d60a6&ct=1743233414170&wdOrigin=OFFICECOM-WEB.MAIN.EDGEWORTH&wdPreviousSessionSrc=HarmonyWeb&wdPreviousSession=b186e18e-4de5-410b-acea-656097fac070)
 
