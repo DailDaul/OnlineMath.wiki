@@ -5,7 +5,8 @@
 
 ### Диаграмма классов клиента
 
-### [Спецификация требований (ТЗ)](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FDailDaul%2FOnlineMath%2Frefs%2Fheads%2Fdocs%2F%25D0%25A2%25D0%2597.docx&wdOrigin=BROWSELINK)
+### Остальное (доступ по ссылкам)
+[Спецификация требований (ТЗ)](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FDailDaul%2FOnlineMath%2Frefs%2Fheads%2Fdocs%2F%25D0%25A2%25D0%2597.docx&wdOrigin=BROWSELINK)
 
-### [Стратегия тестирования + TestCase](https://docs.google.com/spreadsheets/d/1k-aqolkg8G4i4BKJrnhsO_EcnpK-8dVnQnZuQlZ-cdw/edit?gid=0#gid=0)
+[Стратегия тестирования + TestCase](https://docs.google.com/spreadsheets/d/1k-aqolkg8G4i4BKJrnhsO_EcnpK-8dVnQnZuQlZ-cdw/edit?gid=0#gid=0)
 
