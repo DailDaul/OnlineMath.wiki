@@ -146,7 +146,7 @@
 - **500 Internal Server Error:** Ошибка на стороне сервера.
 
 # Остальное (доступ по ссылкам)
-[Спецификация требований (ТЗ)](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FDailDaul%2FOnlineMath%2Frefs%2Fheads%2Fdocs%2F%25D0%25A2%25D0%2597%2520(%25D1%2582%25D0%25B5%25D1%2585%25D0%25BD%25D0%25B8%25D1%2587%25D0%25B5%25D1%2581%25D0%25BA%25D0%25BE%25D0%25B5%2520%25D0%25B7%25D0%25B0%25D0%25B4%25D0%25B0%25D0%25BD%25D0%25B8%25D0%25B5).docx&wdOrigin=BROWSELINK)
+[Спецификация требований (ТЗ)](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FDailDaul%2FOnlineMath%2Frefs%2Fheads%2Fdocs%2F%25D0%25A2%25D0%2597%2520(%25D1%2581%25D0%25BF%25D0%25B5%25D1%2586%25D0%25B8%25D1%2584%25D0%25B8%25D0%25BA%25D0%25B0%25D1%2586%25D0%25B8%25D1%258F%2520%25D1%2582%25D1%2580%25D0%25B5%25D0%25B1%25D0%25BE%25D0%25B2%25D0%25B0%25D0%25BD%25D0%25B8%25D0%25B9).docx&wdOrigin=BROWSELINK)
 
 [Стратегия тестирования + TestCase](https://docs.google.com/spreadsheets/d/1k-aqolkg8G4i4BKJrnhsO_EcnpK-8dVnQnZuQlZ-cdw/edit?gid=0#gid=0)
 
